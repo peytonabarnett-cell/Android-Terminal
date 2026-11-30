@@ -1,0 +1,6 @@
+{
+  "name": "Android Terminal",
+  "description": "A Linux terminal emulator for Android with multi-tab shell sessions, ANSI color rendering, extra-keys toolbar, built-in file editor, and customizable terminal themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
