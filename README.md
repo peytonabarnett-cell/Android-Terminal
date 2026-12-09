@@ -20,3 +20,21 @@ View your app in AI Studio: https://ai.studio/apps/20aecfee-0c61-4658-b5f6-64bbd
 5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
 6. Run the app on an emulator or physical device
 7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+
+# Android Terminal
+
+**Android Terminal** is a lightweight, free Linux terminal emulator built for Android devices, giving you quick command-line access right on your phone or tablet.
+
+## Download
+👉 **[Download the Latest APK from GitHub Releases](https://github.com/peytonabarnett-cell/Android-Terminal/releases/tag/V1)**
+
+### How to Install on Android
+1. Download the `.apk` file from the [Releases](https://github.com/peytonabarnett-cell/Android-Terminal/releases/tag/V1) page.
+2. Open the downloaded file from your phone's **Files** app or browser downloads.
+3. If prompted, tap **Settings** and enable **Allow from this source**, then tap **Install**.
+
+## Key Features
+* **Clean Command-Line Interface:** Fast, distraction-free terminal environment tailored for Android screens.
+* **Linux Shell Access:** Run standard shell commands and scripts directly on your Android device.
+* **Lightweight & Free:** Built for speed with zero subscriptions or ads.
+* 
