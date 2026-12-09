@@ -25,7 +25,6 @@ View your app in AI Studio: https://ai.studio/apps/20aecfee-0c61-4658-b5f6-64bbd
 
 # Android Terminal
 
-
 **Android Terminal** is a lightweight, free Linux terminal emulator built for Android devices, giving you quick command-line access right on your phone or tablet.
 
 ## Download
@@ -40,4 +39,4 @@ View your app in AI Studio: https://ai.studio/apps/20aecfee-0c61-4658-b5f6-64bbd
 * **Clean Command-Line Interface:** Fast, distraction-free terminal environment tailored for Android screens.
 * **Linux Shell Access:** Run standard shell commands and scripts directly on your Android device.
 * **Lightweight & Free:** Built for speed with zero subscriptions or ads.
-* 
+  
