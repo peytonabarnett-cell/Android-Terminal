@@ -21,7 +21,10 @@ View your app in AI Studio: https://ai.studio/apps/20aecfee-0c61-4658-b5f6-64bbd
 6. Run the app on an emulator or physical device
 7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
 
+<meta name="google-site-verification" content="nqaPh8Xvwf7yOxiDudZ82hXWXZ6mXtntCIm0qovJkMI" />
+
 # Android Terminal
+
 
 **Android Terminal** is a lightweight, free Linux terminal emulator built for Android devices, giving you quick command-line access right on your phone or tablet.
 
