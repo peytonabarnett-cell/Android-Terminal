@@ -29,7 +29,7 @@ View your app in AI Studio: https://ai.studio/apps/20aecfee-0c61-4658-b5f6-64bbd
 👉 **[Download the Latest APK from GitHub Releases](https://github.com/peytonabarnett-cell/Android-Terminal/releases/tag/V1)**
 
 ### How to Install on Android
-1. Download the `.apk` file from the [Releases](https://github.com/peytonabarnett-cell/Android-Terminal/releases/tag/V1) page.
+1. Download the `.apk` file from the [Releases](https://github.com/peytonabarnett-cell/Android-Terminal/releases/download/V1/Android-Terminal-v1.0.0.apk) page.
 2. Open the downloaded file from your phone's **Files** app or browser downloads.
 3. If prompted, tap **Settings** and enable **Allow from this source**, then tap **Install**.
 
